@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pomodoro Timer</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div id="stats" style="position: absolute; top: 20px; left: 20px; background-color: rgba(255, 255, 255, 0.8); padding: 10px; border-radius: 10px;">
+    <p id="totalTime">Total Work Time: 0 mins</p>
+    <p id="sessionCount">Sessions Completed: 0</p>
+</div>
+
+
+  <h1>Pomodoro Timer</h1>
+  <div id="session">🍓 Session 1 of 4</div>
+  <div id="mode">Work Time</div>
+  <div id="timer">25:00</div>
+
+  <button id="start">Start</button>
+  <button id="pause">Pause</button>
+  <button id="reset">Reset</button>
+
+  <div id="todo-container">
+    <input type="text" id="todo-input" placeholder="Add a task...">
+    <button id="add-todo">Add</button>
+    <ul id="todo-list"></ul>
+</div>
+
+
+
+  <img id="duck" src="duck.png" alt="Duck" width="120">
+
+
+  <script src="script.js"></script>
+</body>
+</html>
